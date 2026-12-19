@@ -1,0 +1,5 @@
+__pycache__/
+# Logs and settings specific to one computer
+comparison_log.csv
+satellite_log.csv
+calibration.json
